@@ -10,9 +10,9 @@ import os
 RECIPE = """GOLDEN SALTED-EGG LAP CHEONG FRIED RICE
 Golden, smoky, separate grains in 12 minutes.
 
-RICE: 3 cups cold day-old jasmine rice. SAUCE: 1 tbsp light soy, 1 tbsp kecap manis, 1 tsp fish sauce, 1 tsp sesame oil. PROTEIN: 60g lap cheong, 100g prawns. VEG: 1/2 cup peas, 1 carrot, 2 spring onions. EGG: 2 fresh eggs + 1 cooked salted-egg yolk. AROMATICS: 3 garlic minced, 1 tsp ginger, 1/2 tsp white pepper.
+RICE: 3 cups cold day-old jasmine rice. SAUCE: 1 tbsp light soy, 1 tbsp kecap manis, 1 tsp fish sauce, 1 tsp sesame oil, 1 tbsp butter. PROTEIN: 60g lap cheong, 100g prawns. VEG: 1/2 cup peas, 1 carrot, 2 spring onions. EGG: 2 fresh eggs + 1 cooked salted-egg yolk. AROMATICS: 3 garlic minced, 1 tsp ginger, 1/2 tsp white pepper.
 
-1. Wok screaming-hot; fry lap cheong 2 min. 2. Aromatics in; stir 30 sec. 3. Eggs in; scramble to ribbons, 30 sec. 4. Rice in; break clumps. 5. Sauce at wok edge; toss 3-4 min on highest heat. 6. Mash salted yolk into hot butter; fold in. Rest 1 min off heat. Top: crispy garlic, chilli crisp.
+1. Wok screaming-hot; fry lap cheong 2 min. 2. Aromatics in; stir 30 sec. 3. Eggs in; scramble to ribbons 30 sec. 4. Rice in; break clumps. 5. Sauce at wok edge; toss 3-4 min, highest heat. 6. Mash salted yolk into hot butter; fold in. Rest 1 min off heat. Top: crispy garlic, chilli crisp.
 
 VARIATIONS: Veggie - swap meat for 150g smoked tofu, mushrooms. Hotter - add 1 chilli, swap prawns for 100g squid.
 
